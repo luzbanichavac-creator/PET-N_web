@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Petén: Cultura, Gastronomía y Tradición — Trabajo Académico</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <style>
+    /* Colores personalizados: fondo verde claro y verde oscuro para detalles */
+    :root {
+      --verde-oscuro: #0b5a2b;
+      --verde-claro: #eaf8ee;
+    }
+    body { background: linear-gradient(180deg, var(--verde-claro) 0%, #f7fcf8 100%); }
+    .accent { color: var(--verde-oscuro); }
+    .bg-accent { background-color: var(--verde-oscuro); }
+    .btn-accent { background-color: var(--verde-oscuro); }
+  </style>
+</head>
+<body class="font-sans text-gray-800 leading-relaxed">
+
+  <!-- HERO -->
+  <header class="relative h-96 flex items-center justify-center text-center overflow-hidden">
+    <div class="absolute inset-0 opacity-30" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/5/5f/Tikal_Temple_1.jpg'); background-size: cover; background-position: center;"></div>
+    <div class="relative z-10 px-6">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-white drop-shadow-lg" style="text-shadow: 0 2px 6px rgba(0,0,0,0.4);">Petén: Cultura, Gastronomía y Tradición</h1>
+      <p class="mt-4 text-lg text-white/90 max-w-2xl mx-auto">Estudio académico sobre la herencia cultural, las prácticas alimentarias y las expresiones comunitarias del departamento de Petén, Guatemala.</p>
+      <div class="mt-6">
+        <a href="#historia" class="inline-block px-5 py-2 rounded-full btn-accent text-white font-semibold hover:opacity-90 transition">Ir a Historia</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-5xl mx-auto p-6 space-y-12">
+
+    <!-- HISTORIA Y NATURALEZA -->
+    <section id="historia" class="bg-white/80 rounded-lg p-6 shadow">
+      <h2 class="text-2xl font-bold accent">Historia y naturaleza del territorio petenero</h2>
+      <p class="mt-3 text-justify">
+        El departamento de Petén, situado en el extremo norte de la República de Guatemala, constituye una región de relevancia histórica y ecológica. Limitando con México y Belice, y con una topografía que oscila entre selvas densas y cuerpos lacustres como el Lago Petén Itzá, el territorio ha sido escenario de ocupación humana continua desde la época preclásica maya.
+      </p>
+      <p class="mt-2 text-justify">
+        La ciudad de Flores, asentada sobre la antigua Nojpetén, funcionó como capital del último señorío itzá hasta su conquista en 1697. Sitios arqueológicos como Tikal, Yaxhá, El Mirador y Uaxactún atestiguan la complejidad urbana, astronómica y ritual de las sociedades mayas, y constituyen hoy patrimonio cultural y fuente de investigación para disciplinas como la arqueología, la antropología y la historia ambiental.
+      </p>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/35/Templo_del_Gran_Jaguar%2C_Tikal%2C_Guatemala.jpg" alt="Templo de Tikal" class="w-full h-44 object-cover rounded shadow">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/El_Mirador.jpg" alt="El Mirador" class="w-full h-44 object-cover rounded shadow">
+      </div>
+    </section>
+
+    <!-- GASTRONOMÍA AMPLIADA -->
+    <section id="gastronomia" class="bg-white/90 rounded-lg p-6 shadow">
+      <h2 class="text-2xl font-bold accent">Gastronomía petenera: tradición, técnica y significado social</h2>
+      <p class="mt-3 text-justify">
+        La cocina de Petén representa una síntesis entre los recursos naturales de la región y las prácticas culinarias heredadas de los pueblos mayas. Más que una simple alimentación, los alimentos y sus preparaciones funcionan como vehículos de memoria colectiva, transmiten saberes sobre el manejo de ingredientes locales y organizan las dinámicas ceremoniales y festivas de las comunidades.
+      </p>
+
+      <h3 class="mt-4 font-semibold accent">Platillos emblemáticos (descripción y contexto)</h3>
+      <ul class="mt-3 list-disc pl-6 space-y-3 text-justify">
+        <li><strong>Pescado horneado estilo Petén.</strong> Preparado con pescado fresco del lago o ríos cercanos, se marina con naranja agria y achiote para equilibrar acidez y aromas terrosos; se envuelve en hojas de maxán y se hornea o asa a fuego lento. Este plato es paradigmático de la dieta lacustre y de la técnica de conservación y cocción mediante hojas locales.</li>
+        <li><strong>Chilmol (chilmole).</strong> Guiso ritual que incorpora chiles secos, especias tostadas y achiote. Asociado a celebraciones importantes, su preparación colectiva fortalece lazos comunitarios y mantiene técnicas tradicionales de tostado y molienda.</li>
+        <li><strong>Tamales y bollos peteneros.</strong> Elaborados con maíz nixtamalizado y rellenos o acompañados con pepitoria (mezcla de semillas tostadas), son imprescindibles en ceremonias religiosas y fiestas patronales; reflejan la centralidad del maíz como elemento simbólico y alimentario.</li>
+        <li><strong>Dulce de papaya verde y atol de elote.</strong> Postres y bebidas que proveen energía, son servidos en festividades y durante rituales; su consumo está ligado a prácticas intergeneracionales de preparación casera.</li>
+        <li><strong>Harinas de Ramón y mantequilla de corozo.</strong> Productos derivados de especies locales (Brosimum alicastrum, corozo) que muestran la importancia de los recursos forestales en la seguridad alimentaria tradicional.</li>
+      </ul>
+
+      <h3 class="mt-4 font-semibold accent">Aspectos nutricionales y contemporáneos</h3>
+      <p class="mt-2 text-justify">
+        Investigaciones recientes sobre dietas tradicionales resaltan que muchas preparaciones locales presentan perfiles nutricionales adecuados cuando se integran en dietas diversas. El uso del ramón, por ejemplo, ha sido revalorizado por su contenido proteico y su potencial para complementar harinas comerciales, contribuyendo a estrategias locales de nutrición y desarrollo sostenible.
+      </p>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
+        <figure class="rounded overflow-hidden shadow">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Tamales_de_elote.jpg" alt="Tamales de elote" class="w-full h-40 object-cover">
+          <figcaption class="p-2 text-sm text-gray-700">Tamales de elote — preparación tradicional.</figcaption>
+        </figure>
+        <figure class="rounded overflow-hidden shadow">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/Dulces_tipicos_de_Guatemala.jpg" alt="Dulces típicos" class="w-full h-40 object-cover">
+          <figcaption class="p-2 text-sm text-gray-700">Dulces y postres tradicionales.</figcaption>
+        </figure>
+        <figure class="rounded overflow-hidden shadow">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Fish_in_oven.jpg" alt="Pescado horneado" class="w-full h-40 object-cover">
+          <figcaption class="p-2 text-sm text-gray-700">Ejemplo de preparación de pescado.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CELEBRACIONES Y CULTURA -->
+    <section id="cultura" class="bg-white/90 rounded-lg p-6 shadow">
+      <h2 class="text-2xl font-bold accent">Celebraciones, música y artesanías</h2>
+      <p class="mt-3 text-justify">
+        Las fiestas patronales, los novenarios y los rituales mayas que perviven en la región articulan una vida social donde la comida, la música y la danza funcionan como elementos cohesionadores. La marimba, presente en actos públicos y privados, acompaña ceremonias; danzas como la Chatona preservan una memoria simbólica y performativa de la identidad petenera.
+      </p>
+      <p class="mt-2 text-justify">
+        Las artesanías —sombreros de palma, tallados en madera, cerámica y piezas en semillas— constituyen tanto bienes económicos como vehículos de transmisión estética y técnica. Los trajes típicos y los textiles, aunque menos visibles que en regiones altiplánicas, conservan rasgos locales que enlazan formas, materiales y saberes tradicionales.
+      </p>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-4">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Chatona_en_Peten.jpg" alt="Chatona" class="w-full h-48 object-cover rounded shadow">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/96/Guatemala_-_Handicrafts_-_4969.jpg" alt="Artesanías" class="w-full h-48 object-cover rounded shadow">
+      </div>
+    </section>
+
+    <!-- DATOS CURIOSOS AMPLIADOS -->
+    <section id="curiosidades" class="bg-white/90 rounded-lg p-6 shadow">
+      <h2 class="text-2xl font-bold accent">Datos curiosos sobre Petén</h2>
+      <ol class="mt-4 list-decimal pl-6 space-y-3 text-justify">
+        <li><strong>Nombre con sentido geográfico:</strong> "Petén" proviene del itzá y se traduce como “isla” o “lugar de islas”, reflejando la importancia de insularidades lacustres como la de Flores.</li>
+        <li><strong>Última resistencia itzá:</strong> Nojpetén (hoy Flores) fue la capital del reino itzá y uno de los últimos focos de resistencia indígena frente a la conquista española, hasta 1697.</li>
+        <li><strong>Ramón: alimento histórico y actual:</strong> La semilla del ramón fue consumida por los mayas y hoy reaparece en proyectos nutricionales por su aporte proteico y su versatilidad.</li>
+        <li><strong>Ciudades mayas colosales:</strong> El Mirador alberga estructuras que superan en volumen a muchas ciudades antiguas; su paisaje muestra la magnitud de la arquitectura prehispánica.</li>
+        <li><strong>Biodiversidad rica y frágil:</strong> Petén contiene extensas áreas de bosque tropical, hábitat de especies endémicas y migratorias; la conservación es clave para la sustentabilidad regional.</li>
+        <li><strong>Fusión cultural cotidiana:</strong> En muchas comunidades se observan prácticas sincréticas que mezclan rituales católicos con ofrendas mayas y uso de copal en ceremonias.</li>
+        <li><strong>Economía tradicional y moderna:</strong> Productos como el chicle, el xate y la pimienta han sido pilares económicos locales y, en algunos casos, se integran a cadenas de valor contemporáneas.</li>
+        <li><strong>Patrimonio en riesgo y oportunidad:</strong> El turismo cultural aporta recursos pero también presiona ecosistemas frágiles; modelos de turismo sostenible son una prioridad académica y comunitaria.</li>
+      </ol>
+    </section>
+
+    <!-- CONCLUSIÓN -->
+    <section id="conclusion" class="bg-white/90 rounded-lg p-6 shadow">
+      <h2 class="text-2xl font-bold accent">Conclusión</h2>
+      <p class="mt-3 text-justify">
+        Petén es una región donde la historia milenaria, la diversidad biológica y las prácticas culturales se entrelazan. La gastronomía local funciona como una manifestación tangible de esta interrelación: a través de ingredientes autóctonos y técnicas heredadas, las comunidades mantienen vínculos con su pasado mientras afrontan desafíos contemporáneos como la conservación y la seguridad alimentaria.
+      </p>
+      <p class="mt-2 text-justify">
+        Este trabajo ofrece una introducción documentada que puede ampliarse con fuentes primarias (investigaciones arqueológicas, estudios etnográficos y proyectos de nutrición local) para desarrollar análisis más profundos en el marco académico.
+      </p>
+    </section>
+
+  </main>
+
+  <footer class="mt-12 py-6 text-center text-white bg-accent">
+    <div class="max-w-5xl mx-auto">
+      <p class="font-semibold">NutriExpo Petén — Trabajo universitario</p>
+      <p class="text-sm mt-1">Universidad de San Carlos de Guatemala — PEM en Artes Plásticas e Historia del Arte</p>
+      <p class="text-xs mt-2">Autor: Luzbani Alejandra Chavac Melgar — Carné: 202509733</p>
+    </div>
+  </footer>
+
+  <!-- Animaciones con GSAP -->
+  <script>
+    gsap.from("h1", {opacity: 0, y: -30, duration: 1.2});
+    gsap.utils.toArray("section").forEach((sec, i) => {
+      gsap.from(sec, {opacity:0, y:30, duration: 0.9, delay: 0.15*i});
+    });
+  </script>
+</body>
+</html>
